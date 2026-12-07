@@ -1,0 +1,9 @@
+{{ if .IsHome }}
+<script>
+  const cvLink = document.querySelector('.resume-biography a[href$="/uploads/CV_JING_Tao.pdf"]');
+  if (cvLink && cvLink.origin === window.location.origin) {
+    cvLink.setAttribute("download", "CV_JING_Tao.pdf");
+    cvLink.removeAttribute("target");
+  }
+</script>
+{{ end }}

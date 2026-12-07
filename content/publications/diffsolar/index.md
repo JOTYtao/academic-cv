@@ -1,10 +1,13 @@
 ---
-title: "Prior Knowledge-Guided Residual Diffusion Model for Enhanced Regional-Scale Probabilistic Solar Irradiance Forecasting"
-date: "2026-01-22"
+title: "Prior Knowledge-Guided Residual Diffusion Model for Enhanced Short-Term Regional-Scale Probabilistic Solar Irradiance Forecasting"
+date: "2027-03-01"
+publishDate: "2026-12-04"
 authors: ["me", "S. Chen", "T. Du", "M. Li"]
-publication_types: ["manuscript"]
+publication_types: ["article-journal"]
 publication:
-  name: "SSRN preprint"
+  name: "Expert Systems with Applications"
+  volume: "338"
+  pages: "135334"
 featured: true
 selected_work_order: 5
 summary: "Prior-guided residual diffusion models uncertain regional cloud evolution around a smart-persistence forecast."
@@ -12,13 +15,15 @@ image:
   preview_only: true
 selected_work:
   name: "DiffSolar"
-  paper: "https://doi.org/10.2139/ssrn.6113906"
-  paper_label: "Preprint"
+  paper: "https://doi.org/10.1016/j.eswa.2026.135334"
+  paper_label: "Paper"
   github: "https://github.com/JOTYtao/DiffSolar"
   image_alt: "DiffSolar paper figure showing regional residual diffusion forecasting"
 ---
 
-[Preprint](https://doi.org/10.2139/ssrn.6113906) · [GitHub repository](https://github.com/JOTYtao/DiffSolar)
+[Journal article](https://doi.org/10.1016/j.eswa.2026.135334) · [SSRN preprint](https://doi.org/10.2139/ssrn.6113906) · [GitHub repository](https://github.com/JOTYtao/DiffSolar)
+
+Available online in December 2026 and assigned to Volume 338 (March 2027) of *Expert Systems with Applications*, article 135334.
 
 ## Research question
 
@@ -30,10 +35,10 @@ DiffSolar combines a smart-persistence baseline with a diffusion model that samp
 
 ![DiffSolar paper figure showing regional residual diffusion forecasting](featured.png)
 
-*Figure from the DiffSolar preprint.*
+*The DiffSolar framework.*
 
 [Original figure (PDF)](framework.pdf)
 
 ## Results
 
-For four-hour-ahead forecasts on the satellite-derived benchmark, the public manuscript reports **105.9 W/m² RMSE** and a **continuous ranked probability skill score (CRPSS) of 0.367**.
+The study evaluated DiffSolar on the European SARAH satellite-derived irradiance dataset and independent measurements from four BSRN stations. At a four-hour lead time, DiffSolar achieved **105.9 W/m² RMSE** and a **continuous ranked probability skill score (CRPSS) of 36.7%**. The reported relative gains were larger in partly cloudy and overcast conditions.
