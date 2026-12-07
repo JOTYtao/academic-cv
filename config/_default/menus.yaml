@@ -2,6 +2,9 @@ main:
   - name: Home
     pageRef: /
     weight: 10
+  - name: News
+    pageRef: /news
+    weight: 15
   - name: Research
     pageRef: /research
     weight: 20

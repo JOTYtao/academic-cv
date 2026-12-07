@@ -9,12 +9,15 @@ An English-language academic portfolio based on the [HugoBlox Academic CV templa
 | 个人简介、学术邮箱、教育与任职经历 | `data/authors/me.yaml` |
 | 首页与精选论文区块 | `content/_index.md` |
 | 首页下载的公开版简历 | `static/uploads/CV_JING_Tao.pdf` |
+| 新闻与学术动态 | `content/news/` |
 | 研究方向 | `content/research.md` |
 | 教学与学术服务 | `content/experience.md` |
 | 论文与 DOI | `content/publications/<slug>/index.md` |
 | 导航 | `config/_default/menus.yaml` |
 
 新增论文时，可复制一篇现有论文的目录，更新标题、作者、年份、期刊与 DOI。设置 `featured: true` 后，论文会出现在首页。
+
+新增新闻时，在 `content/news/` 添加 Markdown 文件，填写 `title`、`date` 和正文。首页自动显示最近四条，News 页面按日期倒序显示全部动态。
 
 ## 预览与部署
 

@@ -16,6 +16,17 @@ sections:
           enable: true
       name:
         size: md
+  - block: collection
+    id: news
+    content:
+      title: News
+      filters:
+        folders: [news]
+      count: 4
+      archive:
+        text: All news
+    design:
+      view: news-entry
   - block: markdown
     id: research-focus
     content:
